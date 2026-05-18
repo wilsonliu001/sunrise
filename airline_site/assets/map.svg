@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#e8f2ff" />
+  <g transform="translate(40,30)">
+    <rect width="560" height="300" rx="8" fill="#fff" />
+    <text x="20" y="40" font-size="16" fill="#04233a" font-family="PingFang SC, Arial">香港弥敦道522号金龙商业大厦13楼</text>
+    <circle cx="480" cy="200" r="8" fill="#ff6b6b" />
+    <text x="320" y="220" font-size="12" fill="#6b7f9a">办公室位置（示意）</text>
+  </g>
+</svg>

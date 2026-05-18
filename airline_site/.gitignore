@@ -1,0 +1,4 @@
+# Local website repo ignores
+*.log
+.DS_Store
+*.swp

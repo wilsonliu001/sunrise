@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联系我们 - 曙航科技</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/logo.svg" data-i18n-alt="logoAlt" alt="曙航科技" style="height:40px;vertical-align:middle;" /></a>
+      <nav class="site-nav">
+        <a href="index.html" data-i18n="navHome">首页</a>
+        <a href="services.html" data-i18n="navServices">业务范围</a>
+        <a href="about.html" data-i18n="navAbout">关于我们</a>
+        <a href="news.html" data-i18n="navNews">新闻</a>
+        <a href="contact.html" data-i18n="navContact">联系我们</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="zh">中文</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero section-hero">
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="contactHeroEyebrow">联系我们</p>
+        <h1 data-i18n="contactHeroTitle">准备开始您的航空业务合作？</h1>
+        <p class="hero-text" data-i18n="contactHeroText">联系我们的专业团队，为您提供最适合的航空技术服务解决方案。</p>
+      </div>
+    </section>
+
+    <section class="section-contact container">
+      <div class="contact-grid">
+        <div>
+          <h2 data-i18n="contactTitle">公司信息</h2>
+          <p data-i18n="contactCompany">曙航科技有限公司</p>
+          <p data-i18n="contactAddress">地址：香港弥敦道522号金龙商业大厦13楼</p>
+          <p data-i18n="contactPhone">电话：+852 96065795</p>
+          <p data-i18n="contactEmail">邮箱：sat@sunrise-aviation.cn</p>
+          <p data-i18n="contactHours">营业时间：周一至周五 9:00-18:00</p>
+          <div style="margin-top:1rem;">
+            <h3 data-i18n="mapTitle">地图（示意）</h3>
+            <img src="assets/map.svg" alt="map" data-i18n-alt="mapAlt" style="width:100%;max-width:520px;border-radius:8px;" />
+          </div>
+        </div>
+        <div>
+          <h2 data-i18n="contactFormTitle">在线咨询</h2>
+          <form class="contact-form">
+            <label>
+              <span data-i18n="formName">姓名</span>
+              <input type="text" placeholder="请输入姓名" data-i18n-placeholder="formNamePlaceholder" />
+            </label>
+            <label>
+              <span data-i18n="formCompany">公司</span>
+              <input type="text" placeholder="请输入公司名称" data-i18n-placeholder="formCompanyPlaceholder" />
+            </label>
+            <label>
+              <span data-i18n="formMessage">留言</span>
+              <textarea placeholder="请输入咨询内容" data-i18n-placeholder="formMessagePlaceholder"></textarea>
+            </label>
+            <button type="submit" data-i18n="formSubmit">提交</button>
+          </form>
+          <div style="margin-top:1.2rem;">
+            <h3 data-i18n="certSmallTitle">资质（示意）</h3>
+            <img src="assets/cert.svg" alt="cert" data-i18n-alt="certAlt" style="width:260px;border-radius:8px;" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo" data-i18n="footerLogo">曙航科技</p>
+        <p data-i18n="footerAddress">地址：香港弥敦道522号金龙商业大厦13楼</p>
+      </div>
+      <p data-i18n="footerCopyright">Copyright © 2025 曙航科技有限公司. 版权所有</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>

@@ -1,0 +1,14 @@
+# Ignore large media and build artifacts
+*.ncm
+*.mp3
+*.exe
+*.pkg
+*.pyc
+temp_decrypted.*
+__pycache__/
+build/
+dist/
+*.log
+.DS_Store
+*.swp
+airline_site/.git

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#07213a" />
+      <stop offset="100%" stop-color="#0b2a4a" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="600" fill="url(#g)" />
+  <g fill="#4f86ff" opacity="0.12">
+    <ellipse cx="300" cy="450" rx="700" ry="80" />
+  </g>
+  <g transform="translate(140,80)" fill="#fff">
+    <path d="M0 240 L90 170 L130 200 L220 120 L260 140 L360 40 L420 70 L480 0 L520 24 L580 10" stroke="#4f86ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="80" y="140" fill="#eef2ff" font-size="48" font-family="PingFang SC, Arial">飞机全生命周期管理服务商</text>
+  <text x="80" y="200" fill="#9bb3d0" font-size="20" font-family="PingFang SC, Arial">为出租人、航空公司与航材贸易企业提供整链条、全周期服务</text>
+</svg>
